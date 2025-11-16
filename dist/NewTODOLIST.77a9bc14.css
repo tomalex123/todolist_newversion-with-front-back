@@ -1,0 +1,100 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  color: azure;
+  background: radial-gradient(circle, #87ceeb, #c9dae9);
+  padding: 16px;
+  font-family: Lucida Sans, Lucida Sans Regular, Lucida Grande, Lucida Sans Unicode, Geneva, Verdana, sans-serif;
+}
+
+#app {
+  background-color: #4682b4;
+  border-radius: 8px;
+  max-width: 580px;
+  margin: 64px auto;
+  padding: 16px;
+  box-shadow: 0 15px 25px -10px #464242;
+
+  & form {
+    align-items: center;
+    gap: 8px;
+    display: flex;
+
+    & input {
+      border: none;
+      border-radius: 8px;
+      width: 100%;
+      padding: 12px 16px;
+    }
+
+    & button {
+      color: #fff;
+      cursor: pointer;
+      background: red;
+      border: none;
+      border-radius: 8px;
+      padding: 12px 16px;
+      transition: all .15s;
+
+      &:hover {
+        color: red;
+        background: #524f4f;
+      }
+    }
+
+    & button:active {
+      transform: scale(.9);
+      box-shadow: inset 5px 5px 15px 5px #000;
+    }
+  }
+
+  & #tasks-list {
+    margin: 16px 0 0;
+
+    & .tasks-list__item {
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 16px;
+      display: flex;
+
+      & label {
+        cursor: pointer;
+        gap: 8px;
+        display: flex;
+
+        & input {
+          cursor: pointer;
+        }
+
+        & h3 {
+          font-weight: normal;
+        }
+      }
+
+      & button {
+        color: #fff;
+        cursor: pointer;
+        background: #ad0505;
+        border: none;
+        border-radius: 8px;
+        padding: 4px 12px;
+
+        &:hover {
+          color: #eee2e2;
+          background: #524f4f;
+        }
+      }
+
+      & button:active {
+        transform: scale(.9);
+        box-shadow: inset 5px 5px 15px 5px #000;
+      }
+    }
+  }
+}
+/*# sourceMappingURL=NewTODOLIST.77a9bc14.css.map */

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TODOS</title>
+    <link rel="stylesheet" href="./css/styles.css">
+
+</head>
+<body>
+    
+    <div id="app">
+        <form id="form">
+            <input 
+            type="text" 
+            placeholder="Your task here..."
+            name="task"
+            >
+            <button type="submit">ADD</button>
+        </form>
+        <div id="tasks-list"> </div>
+        <div id="todo-footer">
+          <span id="completed-tasks">0</span>
+          /
+          <span id="all-tasks">0</span>  
+        </div>      
+        
+    </div>
+
+    <ul id="list"></ul>
+
+    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/uuid/8.2.0/uuid.min.js"></script> -->
+    <script src="./js/app.js" type="module"></script>
+</body>
+</html>

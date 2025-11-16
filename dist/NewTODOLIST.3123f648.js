@@ -1,0 +1,2 @@
+window.addEventListener("DOMContentLoaded",()=>{document.querySelector("#form").addEventListener("submit",x=>{x.preventDefault(),console.log({id:"undefined"!=typeof crypto&&"function"==typeof crypto.randomUUID?crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,x=>{let e=16*Math.random()|0;return("x"===x?e:3&e|8).toString(16)}),task:x.target.task.value,isCompleted:!1}),x.target.task.value=""})});
+//# sourceMappingURL=NewTODOLIST.3123f648.js.map

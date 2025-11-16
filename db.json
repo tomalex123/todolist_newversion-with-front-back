@@ -1,0 +1,44 @@
+{
+  "tasks": [
+    {
+      "id": "d369c943-b205-4806-a32c-99a9851440b7",
+      "task": "Learn JS",
+      "isCompleted": false
+    },
+    {
+      "id": "6f7236c9-0611-4aa3-9399-de202e61c94d",
+      "task": "Learn JAVA",
+      "isCompleted": false
+    },
+    {
+      "id": "038339c4-f812-4338-9ff8-fd166f487350",
+      "task": "Learn JQUERY",
+      "isCompleted": false
+    },
+    {
+      "id": "f57fb46e-6c9f-40bf-8df3-ef266a866142",
+      "task": "Learn C#",
+      "isCompleted": false
+    },
+    {
+      "id": "ce0a33a4-27a7-4f98-be3a-ff315130680d",
+      "task": "Learn TypeScript",
+      "isCompleted": false
+    },
+    {
+      "id": "00762be8-a6e9-457b-92c9-3aa53177a02e",
+      "task": "Learn Laravel",
+      "isCompleted": false
+    },
+    {
+      "id": "bccf969e-0299-40dc-8069-5310435d404c",
+      "task": "Pay for I-net",
+      "isCompleted": false
+    },
+    {
+      "id": "76a34889-a15f-418e-9e2d-d387d7e48653",
+      "task": "Pay for room service",
+      "isCompleted": false
+    }
+  ]
+}
